@@ -30,12 +30,24 @@ Supported geometric entities and their methods:
   
 ## Usage
 
+### Using the built-in Interactive prompt
+
 1. Run the script from your terminal:
    ```bash
    python calculator.py
    ```
 2. You will be greeted with a prompt `> `.
 3. Enter your geometric expressions using standard Python syntax. Because expressions are evaluated dynamically, you can combine creations and method calls natively.
+
+### Using Python REPL / Command Line
+
+For usage of this program in the command line, use this command in your terminal:
+1. First, open your terminal and type `python` to start the Python REPL.
+2. Then, type:
+   ```python
+   from calculator import *
+   ```
+You can now create objects and perform calculations directly in the Python shell.
 
 ### Examples
 
